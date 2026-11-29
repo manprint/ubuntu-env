@@ -20,13 +20,13 @@
 | Node.js | 26.13.1 |
 | Python | 3.14.4 |
 | Ruby | 3.3.8 |
-| Rust (rustc) | 1.100.0 |
+| Rust (rustc) | 1.100.1 |
 
 ## Build tools & package managers
 
 | Tool | Version |
 |---|---|
-| cargo | 1.100.0 |
+| cargo | 1.100.1 |
 | just | 1.59.0 |
 | npm | 11.20.0 |
 | pip | 25.1.1 |
@@ -45,7 +45,7 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.42.4 |
+| AWS CLI | 2.42.5 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.37.3 |
 | OpenTofu | 1.13.10 |
