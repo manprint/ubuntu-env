@@ -45,7 +45,7 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.42.5 |
+| AWS CLI | 2.42.6 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.37.3 |
 | OpenTofu | 1.13.10 |
