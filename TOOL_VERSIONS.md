@@ -39,7 +39,7 @@
 |---|---|
 | Angular CLI | 22.3.0 |
 | Rails | 8.1.4.1 |
-| PM2 | 7.1.3 |
+| PM2 | 7.1.4 |
 
 ## Cloud & DevOps
 
