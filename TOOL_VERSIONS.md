@@ -15,9 +15,9 @@
 
 | Tool | Version |
 |---|---|
-| Go | 1.27.4 |
+| Go | 1.27.5 |
 | Java (OpenJDK) | 17.0.21.1 |
-| Node.js | 26.14.0 |
+| Node.js | 26.15.0 |
 | Python | 3.14.4 |
 | Ruby | 3.3.8 |
 | Rust (rustc) | 1.100.1 |
@@ -31,13 +31,13 @@
 | npm | 11.21.3 |
 | pip | 25.1.1 |
 | RubyGems | 3.6.7 |
-| bundler | 4.1.1 |
+| bundler | 4.1.2 |
 
 ## Web frameworks & process managers
 
 | Tool | Version |
 |---|---|
-| Angular CLI | 22.3.0 |
+| Angular CLI | 22.3.1 |
 | Rails | 8.1.4.1 |
 | PM2 | 7.1.4 |
 
@@ -45,16 +45,16 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.43.4 |
+| AWS CLI | 2.43.6 |
 | Docker CLI | 29.1.3 |
-| kubectl | 1.37.3 |
+| kubectl | 1.37.4 |
 | OpenTofu | 1.13.11 |
 
 ## AI tooling
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.339 |
+| Claude Code | 2.1.341 |
 
 ## Database clients
 
