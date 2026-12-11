@@ -45,7 +45,7 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.43.6 |
+| AWS CLI | 2.43.7 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.37.4 |
 | OpenTofu | 1.13.11 |
@@ -54,7 +54,7 @@
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.341 |
+| Claude Code | 2.1.345 |
 
 ## Database clients
 
@@ -62,4 +62,4 @@
 |---|---|
 | psql (PostgreSQL) | 18.7 |
 | mariadb / mysql | 11.8.6-MariaDB |
-| mongosh | 2.14.3 |
+| mongosh | 2.14.4 |
