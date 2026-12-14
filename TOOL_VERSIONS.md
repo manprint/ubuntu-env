@@ -54,7 +54,7 @@
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.345 |
+| Claude Code | 2.1.346 |
 
 ## Database clients
 
