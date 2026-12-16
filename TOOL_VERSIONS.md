@@ -45,7 +45,7 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.44.0 |
+| AWS CLI | 2.44.1 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.37.4 |
 | OpenTofu | 1.13.11 |
@@ -54,7 +54,7 @@
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.347 |
+| Claude Code | 2.1.348 |
 
 ## Database clients
 
