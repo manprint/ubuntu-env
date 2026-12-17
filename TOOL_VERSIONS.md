@@ -37,7 +37,7 @@
 
 | Tool | Version |
 |---|---|
-| Angular CLI | 22.3.1 |
+| Angular CLI | 22.3.2 |
 | Rails | 8.1.4.1 |
 | PM2 | 7.1.4 |
 
@@ -45,16 +45,16 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.44.1 |
+| AWS CLI | 2.44.2 |
 | Docker CLI | 29.1.3 |
-| kubectl | 1.37.4 |
+| kubectl | 1.38.0 |
 | OpenTofu | 1.13.11 |
 
 ## AI tooling
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.348 |
+| Claude Code | 2.1.351 |
 
 ## Database clients
 
