@@ -17,7 +17,7 @@
 |---|---|
 | Go | 1.27.5 |
 | Java (OpenJDK) | 17.0.21.1 |
-| Node.js | 26.15.0 |
+| Node.js | 26.15.1 |
 | Python | 3.14.4 |
 | Ruby | 3.3.8 |
 | Rust (rustc) | 1.100.1 |
@@ -45,16 +45,16 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.44.2 |
+| AWS CLI | 2.44.5 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.38.0 |
-| OpenTofu | 1.13.11 |
+| OpenTofu | 1.13.12 |
 
 ## AI tooling
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.351 |
+| Claude Code | 2.1.353 |
 
 ## Database clients
 
