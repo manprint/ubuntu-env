@@ -27,7 +27,7 @@
 | Tool | Version |
 |---|---|
 | cargo | 1.100.1 |
-| just | 1.59.0 |
+| just | 1.60.0 |
 | npm | 11.21.3 |
 | pip | 25.1.1 |
 | RubyGems | 3.6.7 |
