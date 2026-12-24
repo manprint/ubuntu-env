@@ -31,7 +31,7 @@
 | npm | 11.21.3 |
 | pip | 25.1.1 |
 | RubyGems | 3.6.7 |
-| bundler | 4.1.3 |
+| bundler | 4.1.4 |
 
 ## Web frameworks & process managers
 
@@ -45,16 +45,16 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.44.6 |
+| AWS CLI | 2.44.8 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.38.0 |
-| OpenTofu | 1.13.12 |
+| OpenTofu | 1.13.13 |
 
 ## AI tooling
 
 | Tool | Version |
 |---|---|
-| Claude Code | 2.1.354 |
+| Claude Code | 2.1.358 |
 
 ## Database clients
 
