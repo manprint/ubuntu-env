@@ -20,13 +20,13 @@
 | Node.js | 26.15.1 |
 | Python | 3.14.4 |
 | Ruby | 3.3.8 |
-| Rust (rustc) | 1.100.1 |
+| Rust (rustc) | 1.101.0 |
 
 ## Build tools & package managers
 
 | Tool | Version |
 |---|---|
-| cargo | 1.100.1 |
+| cargo | 1.101.0 |
 | just | 1.60.0 |
 | npm | 11.21.3 |
 | pip | 25.1.1 |
