@@ -45,10 +45,10 @@
 
 | Tool | Version |
 |---|---|
-| AWS CLI | 2.44.8 |
+| AWS CLI | 2.44.10 |
 | Docker CLI | 29.1.3 |
 | kubectl | 1.38.0 |
-| OpenTofu | 1.13.13 |
+| OpenTofu | 1.13.14 |
 
 ## AI tooling
 
